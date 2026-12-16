@@ -3573,10 +3573,10 @@ cozy-flags@^2.8.7:
   dependencies:
     microee "^0.0.6"
 
-cozy-flags@^3.0.1:
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/cozy-flags/-/cozy-flags-3.0.1.tgz#ffb0f3e57f6e3d631f8fa420e866f0eacddd222a"
-  integrity sha512-+uvrrzchRxg2+M0a9uoCEJCLDLwe1DdmTgXlu56zFagqMQGCxgLSHLL7MrP/8cjt9LjgzVdqO4Mg+mDtAIqc/g==
+cozy-flags@^4.9.7:
+  version "4.9.7"
+  resolved "https://registry.yarnpkg.com/cozy-flags/-/cozy-flags-4.9.7.tgz#39f0eb7fa3201ae5c21e5c997e2b3e9b5ca4bf36"
+  integrity sha512-OW+DzTPIMJh+Xa2cnZK6r5+W8HZqYFEgFmdnaARUN5HLM4lwZolDokIfutNuWEOsHi95EszoTgSsjGJvjdUJtA==
   dependencies:
     microee "^0.0.6"
 
